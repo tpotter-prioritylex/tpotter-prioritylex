@@ -7,8 +7,9 @@ I am a Colorado lawyer and the founder of [PriorityLex](https://prioritylex.com)
 | Work | What it is | Status |
 |---|---|---|
 | [The Verification Duty as Architectural Specification](https://github.com/tpotter-prioritylex/verification-duty) | A four-layer framework for meeting the lawyer's duty to verify AI-assisted work | Paper, SSRN 6736338, revised August 2026 |
-| [Where the Record Bends](https://github.com/tpotter-prioritylex/where-the-record-bends) | An experiment on whether AI drafters keep to the record when asked to make a statement of facts "stronger", and whether preference training reduces the misstatements | Paper, code and data; Apart Research AI x Epistemics sprint, November 2026 |
+| [Where the Record Bends](https://github.com/tpotter-prioritylex/where-the-record-bends) | An experiment on whether AI drafters keep to the record when asked to make a statement of facts "stronger", and whether preference training reduces the misstatements | Paper, code and data; top 10% of 466 submissions, Apart Research AI x Epistemics sprint, November 2026 |
 | [A Verification Architecture for Government AI](https://github.com/tpotter-prioritylex/govai-verification-architecture) | The framework applied to municipal work, told through one city notice that goes wrong | Presentation to the GovAI Coalition Readiness and Adoption Committee, September 2026 |
+| [Crash Reporting Without Crash Investigators](https://github.com/tpotter-prioritylex/crash-reporting-without-crash-investigators) | The case for an independent body that investigates AI agent incidents, with an incident catalog, a comparison of reporting laws, and the strongest objections | Essay, research findings and data, December 2026 |
 
 ### Other papers
 
