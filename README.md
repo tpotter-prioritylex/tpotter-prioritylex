@@ -55,9 +55,10 @@ An experiment on whether AI judges can tell where a hijacked agent's instruction
 
 The case for funding an independent body that investigates AI agent incidents, the way the NTSB investigates crashes.
 
-<img src="images/crash-reporting-figure1.png" width="420" alt="Three state AI laws require reporting; none requires an investigation">
+<img src="images/agent-incidents-2026.png" width="680" alt="2026 agent incidents, from start to public disclosure">
 
-* **The finding:** California, New York and Illinois now require frontier developers to report AI safety incidents. None of the three requires anyone to investigate them, find the cause or preserve the evidence.
+* **The finding:** Of eight AI agent incidents in 2026, three took more than three months to become public, and only one was independently investigated with access to the developer's records.
+* **The gap:** California, New York and Illinois now require frontier developers to report AI safety incidents. None of the three requires anyone to investigate them, find the cause or preserve the evidence.
 * **The evidence:** a catalog of 18 AI agent incidents and related security events, a comparison of 15 incident-reporting laws, bills and codes, and research notes on the aviation and drug-safety models, legal issues, funding and the strongest objections.
 * **Released:** the essay, plus the datasets and eleven research files under CC BY 4.0.
 
