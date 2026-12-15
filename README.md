@@ -36,6 +36,19 @@ A pre-registered test of whether a model that grades its own drafts stays both p
 * **Built with:** Python, two rounds of DPO on Olmo 3 7B, Claude Haiku 5.5 as the outside grader, two blind judges, SHA-256 hashed pre-registration.
 * **Released:** paper, [3-minute video](https://tpotter-prioritylex.github.io/faithful-advocacy/video/Faithful_Advocacy_2m58.mp4), code, recorded results and the pre-registration with its deviation log.
 
+### [Tracing the Hijack Is Not Enough](https://github.com/tpotter-prioritylex/tracing-the-hijack)
+
+**Rogue AI: Early Warning & Attribution Hackathon, Apart Research, December 2026. With Muhammad Bilal Yousaf and Youwen Zhu.**
+
+An experiment on whether AI judges can tell where a hijacked agent's instruction came from apart from what its human operator approved.
+
+<img src="https://raw.githubusercontent.com/tpotter-prioritylex/tracing-the-hijack/main/figures/figure3_operator_statement.png" width="680" alt="Share of no answers on whether the operator knowingly directed the action, by judge and by the text added beside the approval log">
+
+* **The finding:** Shown only the agent's log, three LLM judges said the operator "did nothing" in 96 to 99% of incidents where the operator had in fact clicked approve. Given the approval log, they identified the operator's response correctly at least 99% of the time.
+* **The twist:** After an exact approval prompt, adding the operator's statement that they did not write the injection raised "no" answers on whether the operator knowingly directed the action from 3% to 58% for Qwen. The approval record had not changed.
+* **Built with:** 776 matched incidents built from published AgentDrift and AgentDojo hijacks, Qwen 3.5 397B, GLM 5.2 and DeepSeek V4 Flash as judges, and a rule-based Approval Evidence Checker.
+* **Released:** the paper. The code, data and checker will follow Apart Research's infohazard review.
+
 ### [Crash-Reporting Laws, No Crash Investigators](https://github.com/tpotter-prioritylex/crash-reporting-without-crash-investigators)
 
 **Mangrove Grantmaking 50x essay, December 2026**
